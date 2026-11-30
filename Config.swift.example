@@ -1,0 +1,19 @@
+import Foundation
+
+/// Copy this file to `NutriSnap/Config.swift` and fill in your credentials.
+/// `NutriSnap/Config.swift` is gitignored so secrets are never committed.
+enum Config {
+    // Anthropic Claude API (food photo recognition, nutrition label OCR, meal text parsing)
+    static let claudeAPIKey = "sk-ant-your-key-here"
+    static let claudeBaseURL = "https://api.anthropic.com/v1"
+    static let claudeModel = "claude-sonnet-4-20250514"
+
+    // Edamam Food Database via RapidAPI (text search fallback)
+    static let edamamBaseURL = "https://edamam-food-and-grocery-database.p.rapidapi.com"
+    static let edamamRapidAPIKey = "your-rapidapi-key"
+    static let edamamRapidAPIHost = "edamam-food-and-grocery-database.p.rapidapi.com"
+
+    // Supabase cloud sync (profiles, daily_logs, saved_products, body_measurements, gym_sessions)
+    static let supabaseURL = "https://your-project.supabase.co"
+    static let supabaseAnonKey = "your-supabase-anon-key"
+}

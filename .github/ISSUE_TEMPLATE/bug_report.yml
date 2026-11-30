@@ -1,0 +1,24 @@
+name: Bug report
+description: Report an issue in meal logging, AI recognition, widgets, HealthKit, or gym tracking.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Today / Macro rings / Water
+        - AI Photo & Label OCR / Barcode
+        - Live Activity / Dynamic Island / Widget
+        - HealthKit sync
+        - Sport / Body tracking
+        - Supabase cloud sync
+    validations:
+      required: true

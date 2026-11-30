@@ -47,7 +47,7 @@ actor OpenFoodFactsService {
         }
 
         var request = URLRequest(url: url)
-        request.setValue("NutriSnap iOS App - github.com/nutrisnap", forHTTPHeaderField: "User-Agent")
+        request.setValue("NutriSnap iOS App - github.com/chilldanil/NutriSnap", forHTTPHeaderField: "User-Agent")
         request.timeoutInterval = 15
 
         let data: Data
