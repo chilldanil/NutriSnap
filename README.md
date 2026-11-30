@@ -33,7 +33,7 @@
 | Input | How it works |
 | :--- | :--- |
 | **Food Photo Recognition** | Snap a meal — `AIService` identifies the dish and estimates portion weight in grams via Claude vision. |
-| **Nutrition Label OCR** | Photograph the back of any package in **English, German (`Eiweiß/Fett/Kohlenhydrate`), or Russian (`Белки/Жиры/Углеводы`)**; automatically normalises kJ → kcal and per-serving → per-100g. |
+| **Nutrition Label OCR** | Photograph the back of any package in **English, German (`Eiweiß/Fett/Kohlenhydrate`); automatically normalises kJ → kcal and per-serving → per-100g. |
 | **Natural Language Meal Parsing** | Type `"3 eggs, 2 tomatoes, splash of olive oil"` and split it into individual macro-scored items automatically. |
 | **Barcode Scanner & Food Search** | Live camera barcode scanning backed by **OpenFoodFacts** *(3M+ European/German products)* and **Edamam** search, plus a personal **Saved Products** library. |
 
